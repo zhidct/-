@@ -1,0 +1,7 @@
+{
+  "name": "Smart Utility Hub",
+  "description": "A comprehensive suite of productivity tools including PDF manipulation, smart image processing, AI-powered mind mapping, and music metadata/lyrics editing.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
